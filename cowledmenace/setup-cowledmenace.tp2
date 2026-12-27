@@ -11,7 +11,7 @@ VERSION ~2.1.0~
 ASK_EVERY_COMPONENT                                                                // Disallow installing all components at once
 	LANGUAGE ~English~ ~english~ ~cowledmenace/lang/english/english.tra~
 	LANGUAGE ~French~ ~french~ ~cowledmenace/lang/french/french.tra~
-//	LANGUAGE ~Russian (by Ulpian)~ ~Russian~ ~cowledmenace/lang/russian/russian.tra~															 
+    LANGUAGE ~Russian (by Ulpian, Saermor & arcanecoast.ru)~ ~Russian~ ~cowledmenace/lang/russian/russian.tra~															 
 	LANGUAGE ~Simplified Chinese~ ~schinese~ ~cowledmenace/lang/schinese/setup.tra~
 //	LANGUAGE ~Italian (translation: threetimesdavey)~ ~Italian~ ~cowledmenace/lang/italian/italian.tra~
 	LANGUAGE ~Polish (by my_summertime, SoM Membress, part of CoB Clan)~ ~polish~ ~cowledmenace/lang/polish/polish.tra~
